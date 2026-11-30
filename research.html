@@ -3,14 +3,14 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
-  <title>Quant Research &mdash; Lakshya Agarwal</title>
-  <meta name="description" content="Quant research stack and live strategy cards. Agentic AI for finance research at Synapse Trading."/>
+  <title>Research &mdash; Lakshya Agarwal</title>
+  <meta name="description" content="Research interests, research experience and selected projects: distributed LLM inference on edge devices, ML-assisted scheduling, agentic tooling, and statistically careful quant ML."/>
   <link rel="icon" type="image/jpeg" href="assets/profile.jpg" />
   <link rel="preconnect" href="https://fonts.googleapis.com"/>
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Source+Serif+4:opsz,wght@8..60,400;8..60,500;8..60,600;8..60,700&display=swap" rel="stylesheet"/>
   <script>(function(){try{var t=localStorage.getItem("theme");if(t==="dark")document.documentElement.classList.add("dark");}catch(e){}})();</script>
-  <link rel="stylesheet" href="assets/styles.css?v=3"/>
+  <link rel="stylesheet" href="assets/styles.css?v=4"/>
 </head>
 <body>
 
@@ -18,8 +18,8 @@
   <div class="topbar-inner">
     <a href="index.html" class="brand">Lakshya Agarwal</a>
     <span class="divider">/</span>
-    <a href="experience.html">Experience</a>
     <a href="research.html">Research</a>
+    <a href="experience.html">Experience</a>
     <a href="projects.html">Projects</a>
     <a href="books.html">Reviews</a>
     <a href="trophies.html">Trophies</a>
@@ -32,55 +32,130 @@
 <main class="container page-body">
 
   <section class="section fade-in">
-    <span class="eyebrow">Quant research</span>
-    <h1 class="display">Research stack &amp; live strategies.</h1>
-    <p class="lead">Quant research has two halves &mdash; the <strong>infrastructure</strong> that makes it tractable, and the <strong>strategies</strong> that actually get tested. This page covers both, and links to <a class="link" href="https://synapsetrading.net" target="_blank" rel="noopener noreferrer">Synapse Trading</a>, where the infrastructure side is being productised.</p>
+    <span class="eyebrow">Research</span>
+    <h1 class="display">Making models run well on real hardware.</h1>
+    <p class="lead">My interests are <strong>distributed and edge inference for large language models</strong>, <strong>ML systems and scheduling</strong>, <strong>agentic LLM tooling</strong>, and <strong>sequence models for noisy financial time series</strong>. The projects below are where I have tested those interests in code, with measurements.</p>
   </section>
 
   <section class="section fade-in d1">
-    <span class="section-heading">Venture</span>
-    <div class="venture">
-      <span class="eyebrow">Synapse Trading &middot; Agentic AI for finance research</span>
-      <h3>Productising the research stack</h3>
-      <p>Most quant research time is spent on <strong>glue work</strong> &mdash; finding internal code, wrangling datasets, rebuilding the same backtest scaffolding. Agentic systems can compress that loop if the substrate underneath is reliable.</p>
-      <p>The infrastructure cards below are the open-source building blocks that feed into that work. <a class="link" href="https://synapsetrading.net" target="_blank" rel="noopener noreferrer">synapsetrading.net</a> &middot; <a class="link" href="mailto:lakshya001@e.ntu.edu.sg">Get in touch</a></p>
+    <span class="section-heading">Research experience</span>
+    <div class="cards">
+      <div class="entry">
+        <div>
+          <div class="when">Aug 2022 &ndash; May 2023</div>
+          <div class="where">Nanyang Technological University</div>
+        </div>
+        <div>
+          <div class="what">President Research Scholar (URECA)</div>
+          <div class="role">Computer vision for construction-site safety &middot; Advisor: Assoc Prof Robert Tiong Lee Kong</div>
+          <ul class="bullets">
+            <li>Detected missing personal protective equipment in site camera footage with a YOLO object detector, deployed at <strong>7 fps on a Raspberry Pi</strong>.</li>
+          </ul>
+        </div>
+      </div>
+      <div class="entry">
+        <div>
+          <div class="when">Aug 2022 &ndash; Dec 2023</div>
+          <div class="where">Nanyang Technological University</div>
+        </div>
+        <div>
+          <div class="what">HPC System Administrator</div>
+          <ul class="bullets">
+            <li>Benchmarked and ran scientific applications on NTU&rsquo;s HPC cluster, testing compiler and runtime configurations and profiling with perf to establish optimal build and execution setups per workload.</li>
+            <li>Represented NTU in the six-person team that <strong>won the ISC23 Student Cluster Competition</strong> (Hamburg, Germany).</li>
+          </ul>
+        </div>
+      </div>
     </div>
   </section>
 
-  <section class="section fade-in d1">
-    <span class="section-heading">Research infrastructure</span>
-    <p class="body-text">Agentic infrastructure for finding internal code, pulling structured financial data, and orchestrating multi-step quantitative analysis.</p>
+  <section class="section fade-in d1" id="projects">
+    <span class="section-heading">Selected projects</span>
     <div class="cards">
-      <a class="row-card" href="https://github.com/lakshya-aga/fruit-thrower" target="_blank" rel="noopener noreferrer">
-        <div class="row-card-type">Featured &middot; Internal code MCP</div>
-        <div class="row-card-title">fruit-thrower</div>
-        <div class="row-card-desc">Indexes internal Python libraries, exposes them through MCP, and now generates new functions with coding agents so research code becomes discoverable, reusable, and extensible.</div>
-        <div class="tags"><span class="tag">Python</span><span class="tag">MCP</span><span class="tag">Code retrieval</span></div>
-      </a>
-      <a class="row-card" href="https://github.com/lakshya-aga/data-mcp" target="_blank" rel="noopener noreferrer">
-        <div class="row-card-type">Featured &middot; Financial data MCP</div>
-        <div class="row-card-title">data-mcp</div>
-        <div class="row-card-desc">Documentation-first financial data layer for agents, with typed wrapper docs, runnable examples, and an agentic flow for adding new market and macro data sources.</div>
-        <div class="tags"><span class="tag">Python</span><span class="tag">MCP</span><span class="tag">Finance</span></div>
-      </a>
-      <a class="row-card" href="https://github.com/lakshya-aga/finagent_v2" target="_blank" rel="noopener noreferrer">
-        <div class="row-card-type">Featured &middot; Research orchestrator</div>
-        <div class="row-card-title">FinAgent v2</div>
-        <div class="row-card-desc">Planner/orchestrator-based quant research agent that ties tools together for multi-step analysis, notebook automation, and faster iteration across research hypotheses.</div>
-        <div class="tags"><span class="tag">Python</span><span class="tag">Agentic AI</span><span class="tag">Quant</span></div>
-      </a>
-      <a class="row-card" href="https://github.com/lakshya-aga/fin-kit" target="_blank" rel="noopener noreferrer">
-        <div class="row-card-type">Quant toolkit</div>
-        <div class="row-card-title">fin-kit</div>
-        <div class="row-card-desc">Reusable quantitative finance utilities built around factor research, mlfinlab workflows, and notebook-friendly experimentation.</div>
-        <div class="tags"><span class="tag">Python</span><span class="tag">Quant</span><span class="tag">Research</span></div>
-      </a>
+
+      <article class="project" id="mdi-llm">
+        <div class="project-meta">Nov 2026 &middot; Python, C++20</div>
+        <h3 class="project-title">Distributed LLM Inference on Heterogeneous Edge Devices</h3>
+        <div class="project-links"><a class="link" href="https://github.com/lakshya-aga/MDI-LLM" target="_blank" rel="noopener noreferrer">github.com/lakshya-aga/MDI-LLM</a></div>
+        <ul class="bullets">
+          <li>Extended a published model-distributed inference framework (codebase of the <strong>IEEE LANMAN 2025 Best Paper</strong>) so Llama-family models run in a recurrent pipeline across mixed CPU-only, GPU and Android devices; ~5,300 lines added.</li>
+          <li>Replaced the per-phone Python/PyTorch/CherryPy runtime with a dependency-free C++ node (NEON kernels, binary wire format replacing pickle) and an Android app via JNI: runtime overhead cut from ~200&ndash;300 MB to a few MB and weights kept in bf16, <strong>roughly halving per-phone memory</strong> (~1.6 GB to ~0.7 GB for TinyLlama-1.1B at 512-token context).</li>
+          <li>Implemented a grouped-query-attention-aware KV cache (one k/v per query group instead of per query head, <strong>8&times; smaller</strong> per sample on TinyLlama), an analytic per-node memory-breakdown script, and memory-bandwidth and link benchmarks that compute the decode-time bound and best layer split for a device cluster.</li>
+        </ul>
+        <div class="tags"><span class="tag">LLM inference</span><span class="tag">Edge</span><span class="tag">C++20</span><span class="tag">Android / JNI</span></div>
+      </article>
+
+      <article class="project" id="fracdiff">
+        <div class="project-meta">Oct 2026 &middot; Python, PyTorch</div>
+        <h3 class="project-title">Cross-Sectional Significance of Fractional Differencing + LSTM Forecasts</h3>
+        <div class="project-links"><a class="link" href="https://github.com/lakshya-aga/ml-trading" target="_blank" rel="noopener noreferrer">github.com/lakshya-aga/ml-trading</a></div>
+        <ul class="bullets">
+          <li>Applied <em>Advances in Financial Machine Learning</em> methodology to NSE/BSE equities with point-in-time index membership: tick/volume/rupee bars, CUSUM event sampling, fractional differencing, triple-barrier labels, sample weights and purged walk-forward CV.</li>
+          <li>Built a within-ticker rotation permutation test for cross-sectional edge after showing the standard iid-shuffle null <strong>understates variance 4.5&times;</strong> and reports p = 0.001 on pure random walks; calibrated the test on simulated GBM universes (p-values uniform) and ran a fracdiff-versus-returns ablation, net of the Indian statutory cost stack.</li>
+          <li>Committed runs use a synthetic tape pending a real Bloomberg pull.</li>
+        </ul>
+        <div class="tags"><span class="tag">Time series</span><span class="tag">LSTM</span><span class="tag">Permutation tests</span></div>
+      </article>
+
+      <article class="project" id="xv6">
+        <div class="project-meta">Aug 2026 &ndash; Present &middot; C, QEMU &middot; In progress</div>
+        <h3 class="project-title">ML-Assisted Memory-Aware Scheduler for xv6-RISC-V</h3>
+        <div class="project-links"><a class="link" href="https://github.com/lakshya-aga/ahead-of-schedule" target="_blank" rel="noopener noreferrer">github.com/lakshya-aga/ahead-of-schedule</a></div>
+        <ul class="bullets">
+          <li>Instrumented the xv6 scheduler with per-process run, sleep, runnable and page-fault statistics plus benchmark user programs; next milestones are a memory-aware scoring policy and a learned stall predictor evaluated on turnaround time and latency.</li>
+        </ul>
+        <div class="tags"><span class="tag">Operating systems</span><span class="tag">Scheduling</span><span class="tag">RISC-V</span></div>
+      </article>
+
+      <article class="project" id="matching-engine">
+        <div class="project-meta">Jul 2026 &middot; C++20</div>
+        <h3 class="project-title">Low-Latency Limit Order Matching Engine</h3>
+        <div class="project-links"><a class="link" href="https://github.com/lakshya-aga/cpp_trading_engine" target="_blank" rel="noopener noreferrer">github.com/lakshya-aga/cpp_trading_engine</a></div>
+        <ul class="bullets">
+          <li>1.8M operations at <strong>1,892 ns/op mean</strong> (p90 4 &micro;s, p99.99 113 &micro;s); eliminated false sharing via cache-line alignment, lock-free SPSC ring buffer for ingestion, profiled with perf and Instruments.</li>
+        </ul>
+        <div class="tags"><span class="tag">Lock-free</span><span class="tag">Cache-aware</span><span class="tag">Profiling</span></div>
+      </article>
+
+      <article class="project" id="finagent">
+        <div class="project-meta">Dec 2025 &ndash; Jul 2026 &middot; Python, MCP, Docker</div>
+        <h3 class="project-title">FinAgent: Agentic Infrastructure for Quantitative Research</h3>
+        <div class="project-links"><a class="link" href="https://github.com/lakshya-aga/fruit-thrower" target="_blank" rel="noopener noreferrer">fruit-thrower</a> &middot; <a class="link" href="https://github.com/lakshya-aga/data-mcp" target="_blank" rel="noopener noreferrer">data-mcp</a> &middot; <a class="link" href="https://github.com/lakshya-aga/finagent_v2" target="_blank" rel="noopener noreferrer">finagent_v2</a></div>
+        <ul class="bullets">
+          <li>Code-RAG MCP server that AST-parses an internal Python library, indexes it with TF-IDF or ChromaDB embeddings, and exposes eight tools, including an agentic <code>generate_function</code> tool that writes and registers missing library functions on demand.</li>
+          <li>Documentation-first financial data MCP (equities, Fama-French, FRED, CBOE, CoinGecko, Bloomberg blpapi) that returns typed signatures and runnable examples so code-writing agents emit correct calls instead of fetching data, <strong>cutting tokens per task by 15%</strong> on average.</li>
+          <li>Planner/orchestrator agent that reproduces quantitative research notebooks end to end; stack published as Docker images via GitHub Actions to GHCR.</li>
+        </ul>
+        <div class="tags"><span class="tag">LLM agents</span><span class="tag">MCP</span><span class="tag">RAG</span></div>
+      </article>
+
+      <article class="project" id="hangman">
+        <div class="project-meta">Jul 2025 &middot; PyTorch, Hugging Face &middot; Trexquant challenge</div>
+        <h3 class="project-title">Hangman Transformer</h3>
+        <div class="project-links"><a class="link" href="https://github.com/lakshya-aga/hangman_transformer" target="_blank" rel="noopener noreferrer">github.com/lakshya-aga/hangman_transformer</a></div>
+        <ul class="bullets">
+          <li>Trained a transformer encoder from scratch to predict the next letter from masked word states; diagnosed a train/play distribution mismatch and fine-tuned on self-generated game states, raising validation accuracy from <strong>40% to ~54&ndash;60%</strong>.</li>
+        </ul>
+        <div class="tags"><span class="tag">Transformers</span><span class="tag">Distribution shift</span></div>
+      </article>
+
+      <article class="project" id="bert">
+        <div class="project-meta">Aug &ndash; Nov 2022 &middot; Python, PyTorch, Hugging Face Transformers</div>
+        <h3 class="project-title">BERT Fine-Tuning for Cybersecurity Threat-Level Classification</h3>
+        <div class="project-links">MSD, via the NTU EDGE industry programme &middot; four-person student team</div>
+        <ul class="bullets">
+          <li>Fine-tuned BERT to classify vulnerability findings from a Qualys-generated dataset into threat levels for MSD&rsquo;s security team.</li>
+          <li>Handled a heavily imbalanced label distribution with minority oversampling and evaluated on F1 rather than accuracy: <strong>94% F1 against a 77% baseline</strong>.</li>
+        </ul>
+        <div class="tags"><span class="tag">NLP</span><span class="tag">Class imbalance</span></div>
+      </article>
+
     </div>
   </section>
 
   <section class="section fade-in d2">
-    <span class="section-heading">Live strategy cards</span>
-    <p class="body-text">A live shelf for strategies and ideas I&rsquo;m actively testing, refining, or trying to falsify. New cards land here as soon as they have a clean hypothesis, a defensible execution rule, and at least one honest result &mdash; even if negative.</p>
+    <span class="section-heading">Research notebook</span>
+    <p class="body-text">A live shelf for strategy ideas I&rsquo;m testing or trying to falsify. A card lands here once it has a clean hypothesis, a defensible execution rule, and at least one honest result &mdash; even a negative one.</p>
 
     <div class="strategy">
       <span class="eyebrow">Strategy card &middot; PMFG / Peripheral Trading</span>
@@ -89,24 +164,8 @@
 
       <div class="tags"><span class="tag">Graph-based alpha</span><span class="tag">PMFG</span><span class="tag">Network filtering</span><span class="tag">Python</span></div>
 
-      <p class="body-text spaced-top">Built to turn a paper idea into something tradeable and measurable. The workflow takes the daily PMFG selection, enters at the <strong>next trading day close</strong>, exits at the <strong>next rebalance close</strong>, and marks the final basket to the latest available close.</p>
-      <p class="body-text">What I like about it is the interpretability. Instead of running another flat ranking model, I can use <strong>network topology</strong> as the signal itself and directly test whether peripheral names behave differently from the dense market core.</p>
+      <p class="body-text spaced-top">The workflow takes the daily PMFG selection, enters at the <strong>next trading day close</strong>, exits at the <strong>next rebalance close</strong>, and marks the final basket to the latest available close. The first forward run is negative, which forces the framework to earn its keep against live marks instead of surviving on a neat in-sample story.</p>
       <div class="paper-cite">Inspired by Pozzi, F., Di Matteo, T., &amp; Aste, T. (2013), <em>Exponential smoothing weighted correlations and financial time series modeling</em>.</div>
-
-      <div class="strategy-points">
-        <div class="strategy-point">
-          <strong>Signal construction</strong>
-          <span>Build a PMFG from the exponentially weighted correlation structure, rank names by the paper-style centrality aggregation, and take the peripheral basket as the tradeable portfolio.</span>
-        </div>
-        <div class="strategy-point">
-          <strong>Execution assumption</strong>
-          <span>Equal-weight across 10 selected names, entered on the next trading day after the signal and exited on the next signal&rsquo;s trading day. Keeps the backtest simple and reproducible.</span>
-        </div>
-        <div class="strategy-point">
-          <strong>Why I like it</strong>
-          <span>The first forward run is negative, which makes the project more real. It forces the framework to earn its keep against live marks instead of surviving on a neat in-sample story.</span>
-        </div>
-      </div>
 
       <div class="metrics">
         <div class="metric"><div class="metric-label">Cumulative forward return</div><div class="metric-value negative">-11.11%</div></div>
@@ -126,12 +185,7 @@
         <svg id="pmfg-chart" class="chart-svg" viewBox="0 0 420 220" role="img" aria-label="Interactive PMFG forward P and L chart"></svg>
       </div>
 
-      <p class="note">Forward P&amp;L generated from the PMFG research repo using a simple execution rule: next-day close entry, next-signal close exit, equal-weight basket. The notebook does <em>not</em> define a canonical execution model, so this dashboard is an explicit research wrapper, not a polished production backtest.</p>
-    </div>
-
-    <div class="strategy">
-      <span class="eyebrow">Placeholder</span>
-      <p class="body-text spaced-top-sm">More strategy cards will land here as soon as they have a clean hypothesis, a minimally defensible execution rule, and at least one honest result worth showing. If a strategy can&rsquo;t hit those bars, it stays in the notebook.</p>
+      <p class="note">Forward P&amp;L uses a simple execution rule: next-day close entry, next-signal close exit, equal-weight basket of 10 names. This is an explicit research wrapper, not a polished production backtest.</p>
     </div>
   </section>
 
@@ -140,6 +194,7 @@
     <ul class="list">
       <li><a class="list-item" href="https://lakshya-aga.github.io/quartz/" target="_blank" rel="noopener noreferrer"><span class="label">Quartz digital garden</span><span class="sub">&middot; The full vault, published</span><span class="arrow">↗</span></a></li>
       <li><a class="list-item" href="books.html"><span class="label">Book reviews</span><span class="sub">&middot; Auto-synced from the vault</span><span class="arrow">›</span></a></li>
+      <li><a class="list-item" href="mailto:lakshya001@e.ntu.edu.sg"><span class="label">Get in touch</span><span class="sub">&middot; lakshya001@e.ntu.edu.sg</span><span class="arrow">›</span></a></li>
     </ul>
   </section>
 
