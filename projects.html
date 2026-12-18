@@ -8,30 +8,50 @@
   <link rel="icon" type="image/jpeg" href="assets/profile.jpg" />
   <link rel="preconnect" href="https://fonts.googleapis.com"/>
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Source+Serif+4:opsz,wght@8..60,400;8..60,500;8..60,600;8..60,700&display=swap" rel="stylesheet"/>
-  <script>(function(){try{var t=localStorage.getItem("theme");if(t==="dark")document.documentElement.classList.add("dark");}catch(e){}})();</script>
-  <link rel="stylesheet" href="assets/styles.css?v=4"/>
+  <link href="https://fonts.googleapis.com/css2?family=Azeret+Mono:wght@100..900&family=Geist:wght@100..900&display=swap" rel="stylesheet"/>
+  <script>(function(){try{if(localStorage.getItem("theme")==="light")document.documentElement.classList.add("light");}catch(e){}})();</script>
+  <link rel="stylesheet" href="assets/styles.css?v=5"/>
 </head>
 <body>
 
-<nav class="topbar" id="topbar">
-  <div class="topbar-inner">
-    <a href="index.html" class="brand">Lakshya Agarwal</a>
-    <span class="divider">/</span>
-    <a href="research.html">Research</a>
-    <a href="experience.html">Experience</a>
-    <a href="projects.html">Projects</a>
-    <a href="books.html">Reviews</a>
-    <a href="trophies.html">Trophies</a>
-    <button class="theme-toggle" type="button" aria-label="Toggle theme">
-      <span class="icon-moon">Dark</span><span class="icon-sun">Light</span>
-    </button>
+<!-- shell:start -->
+<div class="mobilebar">
+  <a href="index.html" class="mb-name">Lakshya Agarwal</a>
+  <span class="mb-loc">SG</span>
+  <button class="menu-btn" type="button" aria-label="Menu" aria-controls="side" aria-expanded="false"><span></span></button>
+</div>
+
+<aside class="side" id="side">
+  <div class="side-block side-head">
+    <div class="side-label">Research &amp; engineering</div>
+    <a class="side-name" href="index.html">Lakshya Agarwal</a>
+    <p class="side-blurb">ML systems: distributed and edge inference for large language models, scheduling, and low-latency C++.</p>
+    <div class="side-loc">Singapore</div>
   </div>
-</nav>
+  <div class="side-block side-orgs">
+    <div class="side-label">Worked with</div>
+    <ul>
+      <li>NTU</li><li>WorldQuant</li><li>Astignes</li><li>Banach</li><li>Cableman</li>
+    </ul>
+  </div>
+  <nav class="side-nav" aria-label="Primary">
+    <a href="index.html"><span class="num">01</span><span class="slash">/</span>Work</a>
+    <a href="research.html"><span class="num">02</span><span class="slash">/</span>Research</a>
+    <a href="experience.html"><span class="num">03</span><span class="slash">/</span>Experience</a>
+    <a href="projects.html"><span class="num">04</span><span class="slash">/</span>Projects</a>
+    <a href="books.html"><span class="num">05</span><span class="slash">/</span>Reading</a>
+    <a href="trophies.html"><span class="num">06</span><span class="slash">/</span>Trophies</a>
+  </nav>
+  <div class="side-foot">
+    <button class="theme-toggle" type="button" aria-label="Toggle theme"><span>Theme</span><span class="when-dark">Dark</span><span class="when-light">Light</span></button>
+    <a class="side-cta" href="mailto:lakshya001@e.ntu.edu.sg"><span>Email me</span><span aria-hidden="true">&#9654;</span></a>
+  </div>
+</aside>
+<!-- shell:end -->
 
-<main class="container page-body">
+<main class="main"><div class="wrap">
 
-  <section class="section fade-in">
+  <section class="page-hero fade-in">
     <span class="eyebrow">Projects &amp; Repositories</span>
     <h1 class="display">All the code.</h1>
     <p class="lead">A compact index of repositories, grouped by area. The research-facing ones are written up with methods and measurements on the <a class="link" href="research.html">Research</a> page.</p>
@@ -180,13 +200,19 @@
     </div>
   </section>
 
+  <!-- footer:start -->
   <footer class="footer">
-    <span>&copy; 2026 Lakshya Agarwal</span>
-    <span><a href="index.html">&larr; Home</a></span>
+    <span>&copy; 2026 Lakshya Agarwal &middot; Singapore</span>
+    <span class="f-links">
+      <a class="ulink" href="https://www.linkedin.com/in/lakshya-agarwal-7567ba1b3/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+      <a class="ulink" href="https://github.com/lakshya-aga" target="_blank" rel="noopener noreferrer">GitHub</a>
+      <a class="ulink" href="https://www.goodreads.com/user/show/199429918-lakshya" target="_blank" rel="noopener noreferrer">Goodreads</a>
+    </span>
   </footer>
+  <!-- footer:end -->
 
-</main>
+</div></main>
 
-<script src="assets/site.js?v=3"></script>
+<script src="assets/site.js?v=4"></script>
 </body>
 </html>
