@@ -53,39 +53,17 @@
 
   <section class="page-hero fade-in">
     <span class="eyebrow">Research</span>
-    <h1 class="display">Making models run well on real hardware.</h1>
-    <p class="lead">My interests are <strong>distributed and edge inference for large language models</strong>, <strong>ML systems and scheduling</strong>, <strong>agentic LLM tooling</strong>, and <strong>sequence models for noisy financial time series</strong>. The projects below are where I have tested those interests in code, with measurements.</p>
+    <h1 class="display">Making models run well on accessible hardware.</h1>
+    <p class="lead">My interests are <strong>distributed and edge inference for large language models</strong>, <strong>ML systems and scheduling</strong>, <strong>agentic LLM tooling</strong>, and <strong>sequence models for noisy financial time series</strong>. The projects below are where I have tested those interests in code, with measurements; my research roles at NTU are on the <a class="link" href="experience.html#research-experience">Experience</a> page.</p>
   </section>
 
-  <section class="section fade-in d1">
-    <span class="section-heading">Research experience</span>
-    <div class="cards">
-      <div class="entry">
-        <div>
-          <div class="when">Aug 2022 &ndash; May 2023</div>
-          <div class="where">Nanyang Technological University</div>
-        </div>
-        <div>
-          <div class="what">President Research Scholar (URECA)</div>
-          <div class="role">Computer vision for construction-site safety &middot; Advisor: Assoc Prof Robert Tiong Lee Kong</div>
-          <ul class="bullets">
-            <li>Detected missing personal protective equipment in site camera footage with a YOLO object detector, deployed at <strong>7 fps on a Raspberry Pi</strong>.</li>
-          </ul>
-        </div>
-      </div>
-      <div class="entry">
-        <div>
-          <div class="when">Aug 2022 &ndash; Dec 2023</div>
-          <div class="where">Nanyang Technological University</div>
-        </div>
-        <div>
-          <div class="what">HPC System Administrator</div>
-          <ul class="bullets">
-            <li>Benchmarked and ran scientific applications on NTU&rsquo;s HPC cluster, testing compiler and runtime configurations and profiling with perf to establish optimal build and execution setups per workload.</li>
-            <li>Represented NTU in the six-person team that <strong>won the ISC23 Student Cluster Competition</strong> (Hamburg, Germany).</li>
-          </ul>
-        </div>
-      </div>
+  <section class="section fade-in d1" id="interests">
+    <span class="section-heading">Research interests</span>
+    <div class="rows">
+      <a class="row" href="#mdi-llm"><span class="n">Edge inference</span><span class="d">Splitting LLMs across CPU-only, GPU and mobile devices; memory- and bandwidth-aware layer placement; KV-cache design.</span><span class="y">01</span></a>
+      <a class="row" href="#xv6"><span class="n">Scheduling</span><span class="d">Learned and memory-aware scheduling policies, runtime overhead, and profiling-driven optimisation from kernels up to clusters.</span><span class="y">02</span></a>
+      <a class="row" href="#finagent"><span class="n">Agentic tooling</span><span class="d">Code retrieval and typed data interfaces that make code-writing agents correct and cheaper per task.</span><span class="y">03</span></a>
+      <a class="row" href="#fracdiff"><span class="n">Noisy time series</span><span class="d">Sequence models for financial data, evaluated honestly: calibrated permutation tests, purged cross-validation, results net of costs.</span><span class="y">04</span></a>
     </div>
   </section>
 
@@ -135,6 +113,18 @@
           <li>1.8M operations at <strong>1,892 ns/op mean</strong> (p90 4 &micro;s, p99.99 113 &micro;s); eliminated false sharing via cache-line alignment, lock-free SPSC ring buffer for ingestion, profiled with perf and Instruments.</li>
         </ul>
         <div class="tags"><span class="tag">Lock-free</span><span class="tag">Cache-aware</span><span class="tag">Profiling</span></div>
+      </article>
+
+      <article class="project" id="option-calibration">
+        <div class="project-meta">Oct 2026 &middot; Python &middot; WorldQuant University MScFE &middot; three-person team</div>
+        <h3 class="project-title">Stochastic-Volatility Option Calibration and Exotic Pricing</h3>
+        <div class="project-links"><a class="link" href="https://github.com/lakshya-aga/option-calibration" target="_blank" rel="noopener noreferrer">github.com/lakshya-aga/option-calibration</a></div>
+        <ul class="bullets">
+          <li>Calibrated <strong>Heston (1993)</strong> and <strong>Bates (1996)</strong> models to 15- and 60-day equity option quotes with both <strong>Lewis (2001)</strong> and <strong>Carr&ndash;Madan (1999)</strong> FFT pricing; the two pricers agree to within 3.5&times;10<sup>&minus;7</sup> USD, and grid search plus Nelder&ndash;Mead under the Feller constraint gives identical parameters from either.</li>
+          <li>Showed that most of the remaining error is in the data, not the model: the quotes violate put&ndash;call parity by up to 1.74 USD, so no arbitrage-free model can beat an MSE of 0.206, and the calibration reaches 0.249. A multi-start check found that one short maturity identifies only the current variance and the skew, not the mean-reversion parameters.</li>
+          <li>Priced an Asian call (<strong>200,000-path Heston Monte Carlo</strong>, 4.74 USD, 95% CI &plusmn;0.013) and a 70-day put under Bates (Monte Carlo within one standard error of the closed form), then fitted a <strong>CIR (1985)</strong> short-rate model to a spline-interpolated Euribor curve (RMSE 4 bp) and simulated the 12-month rate one year ahead.</li>
+        </ul>
+        <div class="tags"><span class="tag">Heston</span><span class="tag">Bates</span><span class="tag">FFT pricing</span><span class="tag">Monte Carlo</span><span class="tag">CIR</span></div>
       </article>
 
       <article class="project" id="finagent">

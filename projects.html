@@ -53,51 +53,15 @@
 
   <section class="page-hero fade-in">
     <span class="eyebrow">Projects &amp; Repositories</span>
-    <h1 class="display">All the code.</h1>
-    <p class="lead">A compact index of repositories, grouped by area. The research-facing ones are written up with methods and measurements on the <a class="link" href="research.html">Research</a> page.</p>
+    <h1 class="display">Everything else in the repo shelf.</h1>
+    <p class="lead">Repositories that aren&rsquo;t written up elsewhere, grouped by area. My main projects &mdash; MDI-LLM, the xv6 scheduler, the matching engine, option calibration, ml-trading, FinAgent, the Hangman transformer and BERT &mdash; are on the <a class="link" href="research.html#projects">Research</a> page with methods and measurements.</p>
   </section>
 
   <section class="section fade-in d1">
-    <span class="section-heading">ML systems &amp; inference</span>
+    <span class="section-heading">Systems &amp; C++</span>
     <div class="cards">
-      <a class="row-card" href="https://github.com/lakshya-aga/MDI-LLM" target="_blank" rel="noopener noreferrer">
-        <div class="row-card-type">Distributed inference &middot; 2026</div>
-        <div class="row-card-title">MDI-LLM</div>
-        <div class="row-card-desc">Model-distributed LLM inference across mixed CPU-only, GPU and Android devices, with a dependency-free C++ node and a grouped-query-attention-aware KV cache.</div>
-        <div class="tags"><span class="tag">Python</span><span class="tag">C++20</span><span class="tag">Android / JNI</span></div>
-      </a>
-      <a class="row-card" href="https://github.com/lakshya-aga/ahead-of-schedule" target="_blank" rel="noopener noreferrer">
-        <div class="row-card-type">Operating systems &middot; In progress</div>
-        <div class="row-card-title">ahead-of-schedule</div>
-        <div class="row-card-desc">ML-assisted memory-aware scheduler for xv6-RISC-V, with per-process run, sleep, runnable and page-fault instrumentation.</div>
-        <div class="tags"><span class="tag">C</span><span class="tag">QEMU</span><span class="tag">xv6</span></div>
-      </a>
-      <a class="row-card" href="https://github.com/lakshya-aga/hangman_transformer" target="_blank" rel="noopener noreferrer">
-        <div class="row-card-type">Transformers &middot; 2025</div>
-        <div class="row-card-title">Hangman Transformer</div>
-        <div class="row-card-desc">Transformer encoder trained from scratch for the Trexquant challenge; fine-tuning on self-generated game states lifted validation accuracy from 40% to ~54&ndash;60%.</div>
-        <div class="tags"><span class="tag">PyTorch</span><span class="tag">Hugging Face</span></div>
-      </a>
-      <a class="row-card" href="https://github.com/lakshya-aga/techfest-scse-ntu" target="_blank" rel="noopener noreferrer">
-        <div class="row-card-type">Computer vision &middot; Techfest winner</div>
-        <div class="row-card-title">Attention &amp; Engagement Tracker</div>
-        <div class="row-card-desc">Computer vision project for classroom attention tracking, built for Techfest and awarded winner.</div>
-        <div class="tags"><span class="tag">Computer Vision</span><span class="tag">Python</span><span class="tag">Streamlit</span></div>
-      </a>
-    </div>
-  </section>
-
-  <section class="section fade-in d1">
-    <span class="section-heading">Systems &amp; low-latency C++</span>
-    <div class="cards">
-      <a class="row-card" href="https://github.com/lakshya-aga/cpp_trading_engine" target="_blank" rel="noopener noreferrer">
-        <div class="row-card-type">Matching engine &middot; 2026</div>
-        <div class="row-card-title">cpp_trading_engine</div>
-        <div class="row-card-desc">Limit order matching engine: 1,892 ns/op mean over 1.8M operations, lock-free SPSC ring buffer, cache-line alignment to remove false sharing.</div>
-        <div class="tags"><span class="tag">C++20</span><span class="tag">Lock-free</span><span class="tag">perf</span></div>
-      </a>
       <a class="row-card" href="https://github.com/lakshya-aga/cpp_finincial_engineering_baruch" target="_blank" rel="noopener noreferrer">
-        <div class="row-card-type">Pricing engine</div>
+        <div class="row-card-type">Pricing engine &middot; Baruch C++ certificate</div>
         <div class="row-card-title">cpp_baruch</div>
         <div class="row-card-desc">C++ options pricing engine covering Black&ndash;Scholes closed-form, Monte Carlo, and lattice / finite-difference methods for vanilla and exotic instruments.</div>
         <div class="tags"><span class="tag">C++</span><span class="tag">Derivatives</span><span class="tag">Monte Carlo</span></div>
@@ -115,7 +79,7 @@
         <div class="tags"><span class="tag">React</span><span class="tag">Flask</span><span class="tag">PostgreSQL</span></div>
       </a>
       <a class="row-card" href="https://github.com/lakshya-aga/spotted-zebra-copy" target="_blank" rel="noopener noreferrer">
-        <div class="row-card-type">Backend service</div>
+        <div class="row-card-type">Backend service &middot; Banach Technologies</div>
         <div class="row-card-title">Fixed Coupon Note Pricer</div>
         <div class="row-card-desc">API server for pricing fixed coupon notes across selected equities, with configurable barriers, coupon structures, and maturity assumptions.</div>
         <div class="tags"><span class="tag">Go</span><span class="tag">Derivatives</span><span class="tag">Pricing</span></div>
@@ -123,15 +87,9 @@
     </div>
   </section>
 
-  <section class="section fade-in d2">
-    <span class="section-heading">Quant ML &amp; research</span>
+  <section class="section fade-in d1">
+    <span class="section-heading">Quant research</span>
     <div class="cards">
-      <a class="row-card" href="https://github.com/lakshya-aga/ml-trading" target="_blank" rel="noopener noreferrer">
-        <div class="row-card-type">Time series &middot; 2026</div>
-        <div class="row-card-title">ml-trading</div>
-        <div class="row-card-desc">Fractional differencing + LSTM forecasts on NSE/BSE equities, with a calibrated within-ticker rotation permutation test for cross-sectional edge.</div>
-        <div class="tags"><span class="tag">Python</span><span class="tag">PyTorch</span><span class="tag">Statistics</span></div>
-      </a>
       <a class="row-card" href="https://github.com/lakshya-aga/trading-with-gdelt" target="_blank" rel="noopener noreferrer">
         <div class="row-card-type">Macro / FX research</div>
         <div class="row-card-title">Trading with GDELT</div>
@@ -144,30 +102,6 @@
         <div class="row-card-desc">ML-assisted stock selection and portfolio construction workflow for forecasting, ranking, and monthly long-short basket generation.</div>
         <div class="tags"><span class="tag">Python</span><span class="tag">ARIMA</span><span class="tag">Jupyter</span></div>
       </a>
-    </div>
-  </section>
-
-  <section class="section fade-in d2">
-    <span class="section-heading">Agentic tooling</span>
-    <div class="cards">
-      <a class="row-card" href="https://github.com/lakshya-aga/fruit-thrower" target="_blank" rel="noopener noreferrer">
-        <div class="row-card-type">Code-RAG MCP</div>
-        <div class="row-card-title">fruit-thrower</div>
-        <div class="row-card-desc">AST-parses an internal Python library, indexes it with TF-IDF or ChromaDB embeddings, and exposes eight MCP tools, including one that writes and registers missing functions on demand.</div>
-        <div class="tags"><span class="tag">Python</span><span class="tag">MCP</span><span class="tag">RAG</span></div>
-      </a>
-      <a class="row-card" href="https://github.com/lakshya-aga/data-mcp" target="_blank" rel="noopener noreferrer">
-        <div class="row-card-type">Financial data MCP</div>
-        <div class="row-card-title">data-mcp</div>
-        <div class="row-card-desc">Documentation-first data layer that returns typed signatures and runnable examples so code-writing agents emit correct calls; 15% fewer tokens per task on average.</div>
-        <div class="tags"><span class="tag">Python</span><span class="tag">MCP</span><span class="tag">Finance</span></div>
-      </a>
-      <a class="row-card" href="https://github.com/lakshya-aga/finagent_v2" target="_blank" rel="noopener noreferrer">
-        <div class="row-card-type">Research orchestrator</div>
-        <div class="row-card-title">FinAgent v2</div>
-        <div class="row-card-desc">Planner/orchestrator agent that reproduces quantitative research notebooks end to end; published as Docker images to GHCR.</div>
-        <div class="tags"><span class="tag">Python</span><span class="tag">Agents</span><span class="tag">Docker</span></div>
-      </a>
       <a class="row-card" href="https://github.com/lakshya-aga/fin-kit" target="_blank" rel="noopener noreferrer">
         <div class="row-card-type">Quant toolkit</div>
         <div class="row-card-title">fin-kit</div>
@@ -177,7 +111,25 @@
     </div>
   </section>
 
-  <section class="section fade-in d3">
+  <section class="section fade-in d2">
+    <span class="section-heading">ML &amp; apps</span>
+    <div class="cards">
+      <a class="row-card" href="https://github.com/lakshya-aga/techfest-scse-ntu" target="_blank" rel="noopener noreferrer">
+        <div class="row-card-type">Computer vision &middot; Techfest winner</div>
+        <div class="row-card-title">Attention &amp; Engagement Tracker</div>
+        <div class="row-card-desc">Computer vision project for classroom attention tracking, built for Techfest and awarded winner.</div>
+        <div class="tags"><span class="tag">Computer Vision</span><span class="tag">Python</span><span class="tag">Streamlit</span></div>
+      </a>
+      <a class="row-card" href="https://github.com/lakshya-aga/shop-genie" target="_blank" rel="noopener noreferrer">
+        <div class="row-card-type">Full-stack app</div>
+        <div class="row-card-title">Shop Genie</div>
+        <div class="row-card-desc">Shopify-focused app for generating cleaner product media and SEO copy for small catalogs.</div>
+        <div class="tags"><span class="tag">React Router</span><span class="tag">Shopify</span><span class="tag">Node</span></div>
+      </a>
+    </div>
+  </section>
+
+  <section class="section fade-in d2">
     <span class="section-heading">Notes &amp; side projects</span>
     <div class="cards">
       <a class="row-card" href="https://lakshya-aga.github.io/quartz/" target="_blank" rel="noopener noreferrer">
@@ -185,12 +137,6 @@
         <div class="row-card-title">Quartz digital garden</div>
         <div class="row-card-desc">My Obsidian vault published with Quartz &mdash; notes on quant finance, ML papers, C++ and systems.</div>
         <div class="tags"><span class="tag">Quartz</span><span class="tag">Obsidian</span></div>
-      </a>
-      <a class="row-card" href="https://github.com/lakshya-aga/shop-genie" target="_blank" rel="noopener noreferrer">
-        <div class="row-card-type">Full-stack app</div>
-        <div class="row-card-title">Shop Genie</div>
-        <div class="row-card-desc">Shopify-focused app for generating cleaner product media and SEO copy for small catalogs.</div>
-        <div class="tags"><span class="tag">React Router</span><span class="tag">Shopify</span><span class="tag">Node</span></div>
       </a>
       <a class="row-card" href="trophies.html">
         <div class="row-card-type">Side project</div>
